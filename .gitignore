@@ -1,0 +1,16 @@
+# Real league data — not committed
+inputs/*.csv
+!inputs/*.example.csv
+
+# Generated outputs
+outputs/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+*.egg-info/
+
+# OS
+.DS_Store
